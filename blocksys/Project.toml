@@ -1,0 +1,12 @@
+name = "blocksys"
+uuid = "3f8e976f-8dec-42ba-831d-8591cc61c196"
+authors = ["junsevith <pawelstanik44@gmail.com>"]
+version = "0.1.0"
+
+[deps]
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+SparseArrays = "2f01184e-e22b-5df5-ae63-d93ebab69eaf"
+
+[compat]
+LinearAlgebra = "1.11.0"
+SparseArrays = "1.11.0"
